@@ -54,13 +54,13 @@ ORDER BY COUNT(sku_id) DESC ;
 SELECT * FROM dbo.zepto
 WHERE mrp = 0 OR discountedSellingPrice = 0 ;
 
-DELETE FROM zepto
-WHERE mrp = 0;
+--DELETE FROM zepto
+--WHERE mrp = 0;
 
 --convert paise to rupees
-UPDATE dbo.zepto
-SET mrp = mrp / 100.0,
-discountedSellingPrice = discountedSellingPrice / 100.0;
+--UPDATE dbo.zepto
+--SET mrp = mrp / 100.0,
+--discountedSellingPrice = discountedSellingPrice / 100.0;
 
 SELECT mrp, discountedSellingPrice FROM dbo.zepto;
 
